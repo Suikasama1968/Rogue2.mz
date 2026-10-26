@@ -104,8 +104,6 @@ __endasm;
 void KEY_Scan(void) __naked
 {
 __asm
-    di
-
     call    _BANK_VRAM            // VRAM/I/O バンクに切替
 
     ld  hl, (LOOP_COUNT)          // 乱数のシード用
@@ -130,7 +128,6 @@ KEY_SCAN_LOOP:
     // メッセージを保持している0xd000以降のDRAMへ戻す
     call    _BANK_DRAM_H
 
-    ei
     ret
 __endasm;
 }
