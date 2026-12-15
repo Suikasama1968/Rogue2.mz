@@ -20,7 +20,7 @@ extern "C" {
 #define QDPE    0x1134  //
 #define QDPG    0x1136  //
 #define QDPI    0x1138  //
-#define QDIO    0xfa00  // 実行
+#define QDIO    0xe80d  // 実行
 
 // QD バッファー
 #define QD_INFO_BLOCK   0x10f0  // インフォメーションブロック
